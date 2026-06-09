@@ -7,7 +7,6 @@ A Godot 4.x prototyping workspace.
 | Directory | Description |
 |---|---|
 | `basket-fall/` | A physics-based basket catching game |
-| `skills/` | AI development knowledge base and reference materials |
 
 ## Structure
 
