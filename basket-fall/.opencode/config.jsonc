@@ -1,0 +1,11 @@
+{
+  // Project-local OpenCode configuration
+  // Extends global config in C:\Users\ZEEC\.config\opencode\opencode.jsonc
+
+  "skills": {
+    "paths": [
+      // Project-local AI skills
+      ".agents/skills"
+    ]
+  }
+}
